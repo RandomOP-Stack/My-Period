@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Period-Sathi😘</title>
+  <link rel="icon" href="icon2.png" />
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="My Period">
+<link rel="apple-touch-icon" href="icon.png">
+
+
+</head>
+<body>
+<div id="splash">
+  <div class="heart"></div>
+  <h1>Amr Chonaa Bou😘</h1>
+</div>
+
+ 
+
+<header class="top">
+<div class="top-left">
+<div class="avatar">❤</div>
+<div class="titles">
+<div class="app-name">My Period</div>
+<div class="subtitle">for <strong>Sathi</strong> — amr chonaa</div>
+</div>
+</div>
+
+</header>
+
+
+<section class="card" id="predictionCard">
+<div class="card-row">
+<div>
+<div class="label">Last period start</div>
+<div id="lastDate" class="large">27 Oct 2025</div>
+</div>
+<div>
+<div class="label">Cycle length</div>
+<div class="large"><input id="cycleInput" type="number" min="21" max="40" value="28"> days</div>
+</div>
+</div>
+
+
+<hr>
+<div class="prediction">
+<div class="pred-title">Predicted next start</div>
+<div id="nextDate" class="pred-date">—</div>
+<div id="countdown" class="countdown">—</div>
+</div>
+
+
+<div class="actions">
+<button id="startPeriodBtn" class="primary">I started — log it</button>
+<button id="markFertile" class="ghost">Show fertile window</button>
+</div>
+</section>
+
+
+<section class="card small-grid">
+<button class="small" id="waterBtn">💧 Water reminder</button>
+<button class="small" id="storyBtn">📖 Tiny story</button>
+<button class="small" id="jokeBtn">😄 Cheer me up</button>
+<button class="small" id="giftBtn">🎁 Gift idea</button>
+</section>
+
+
+<section class="card">
+<div class="label">Mood today</div>
+<div class="mood-row">
+<input id="moodRange" type="range" min="0" max="10" value="5">
+<div id="moodVal" class="mood-val">5</div>
+</div>
+<div class="note">
+<textarea id="moodNote" placeholder="Write a little note....."></textarea>
+<div class="note-actions"><button id="saveNote" class="ghost small">Save</button></div>
+</div>
+</section>
+
+
+<section class="card" id="historyCard">
+<div class="label">History</div>
+<ul id="historyList" class="history-list"> <!-- populated in JS --> </ul>
+</section>
+
+
+<footer class="foot">Made with ❤ by Trishik — tap the heart for a surprise</footer>
+</main>
+
+
+<!-- subtle floating heart for surprise -->
+<div id="heartPop" class="heart-pop">❤</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
